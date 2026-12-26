@@ -7,7 +7,7 @@
 
 
 
-main fd : The Goldfinch . It . One Wheat Mark . Strangers things . the turning . Fight Club.  Rick and Morty . Ru Twitch . .  ( andd i forgot )
+main fd : The Goldfinch . It . One Wheat Mark . Strangers things . the turning . Fight Club.  Rick and Morty . Ru Twitch,,шпана,еблан сквад,, . .  ( andd i forgot )
 
 
 
